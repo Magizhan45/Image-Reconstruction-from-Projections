@@ -1,0 +1,9 @@
+Colour Image Enhancement Report: test_image
+Synthetic-noise denoising metrics are measured against the original image.
+Contrast enhancement/sharpening change the image intentionally; metrics alone do not determine visual quality.
+
+Method	MSE	PSNR (dB)	SSIM
+Gaussian noisy	0.000456	33.41	0.4024
+Gaussian denoising	0.002631	25.80	0.4448
+Salt-and-pepper noisy	0.011795	19.28	0.5939
+Median denoising	0.000305	35.15	0.9979

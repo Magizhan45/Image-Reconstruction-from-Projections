@@ -1,0 +1,9 @@
+Colour Image Enhancement Report: sunset
+Synthetic-noise denoising metrics are measured against the original image.
+Contrast enhancement/sharpening change the image intentionally; metrics alone do not determine visual quality.
+
+Method	MSE	PSNR (dB)	SSIM
+Gaussian noisy	0.000675	31.70	0.6697
+Gaussian denoising	0.000499	33.02	0.9176
+Salt-and-pepper noisy	0.008361	20.78	0.5094
+Median denoising	0.000917	30.38	0.9093

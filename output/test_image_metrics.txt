@@ -1,0 +1,14 @@
+Image Processing and Reconstruction Results: test_image
+MSE: lower is better; PSNR and SSIM: higher is generally better.
+Method	MSE	PSNR (dB)	SSIM
+Gaussian noisy	0.000788	31.04	0.3281
+Gaussian spatial filter	0.003225	24.92	0.4173
+Median filter	0.000534	32.72	0.9964
+Frequency low-pass	0.005567	22.54	0.5487
+Degraded image	0.002304	26.38	0.9212
+Regularized inverse filter	0.000913	30.40	0.8216
+Wiener/MMSE-style filter	0.000763	31.17	0.7356
+Simple back projection	0.103821	9.84	0.1258
+Filtered back projection	0.000767	31.15	0.7985
+SART reconstruction	0.168082	7.74	0.7494
+Noisy FBP reconstruction	0.002442	26.12	0.2000
